@@ -2,7 +2,7 @@
 "NativeErrorPage.BadCertDomain.AdvancedButton.v149" = "Të mëtejshme";
 
 /* On certificate error page, this is the advanced information explaining why the certificate is invalid. %1$@ is the app name (e.g. Firefox). %2$@ is the site URL. */
-"NativeErrorPage.BadCertDomain.AdvancedInfo.v149" = "%1$@ s’i zë besë këtij sajti, ngaqë dëshmia e gjetur s’është e vlefshme për %2$@.";
+"NativeErrorPage.BadCertDomain.AdvancedInfo.v149" = "%1$@-i s’i zë besë këtij sajti, ngaqë dëshmia e gjetur s’është e vlefshme për %2$@.";
 
 /* On certificate error page, this is the security information shown in the advanced section. */
 "NativeErrorPage.BadCertDomain.AdvancedSecurityInfo.v149" = "Ky sajt s’lejon lidhje që s’janë të siguruara.";
